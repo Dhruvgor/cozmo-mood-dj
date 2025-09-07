@@ -1,0 +1,12 @@
+# Runtime requirements for Cozmo Mood DJ
+# ------------------------------------------------------------
+# IMPORTANT: The Cozmo Python SDK is NOT published on PyPI.
+# Install it first from the official (archived) repo:
+#
+  git clone https://github.com/anki/cozmo-python-sdk.git
+  cd cozmo-python-sdk
+  pip install -e .
+#
+# If your environment supports direct URL installs, you can TRY
+# uncommenting the line below (less reliable on Windows): cozmo @ git+https://github.com/anki/cozmo-python-sdk.git Your app scripts otherwise use only Python��s standard library (random, time, webbrowser, sys), so no extra packages needed. Optional dev tools (uncomment if you add tests or linting): pytest==8.3.2 black==24.8.0
+ruff==0.5.7
